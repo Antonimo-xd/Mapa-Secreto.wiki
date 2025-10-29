@@ -1,0 +1,2 @@
+Mi proyecto es Mapa Secreto, una plataforma curada y asistida por la comunidad para catalogar el comercio local.
+La aplicación permite a los usuarios ver el mapa interactivo y sugerir nuevas tiendas, puestos o servicios. Estas sugerencias no se publican al instante; pasan a un panel de moderación donde yo (el administrador) las reviso, edito si es necesario y las apruebo para que aparezcan en el mapa.
